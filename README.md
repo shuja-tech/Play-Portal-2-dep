@@ -9,7 +9,7 @@ A modern web-based gaming platform built with Flask and Supabase, featuring 20+ 
 
 ## 🌐 Live Demo
 
-**Production URL:** [https://play-portal-2.vercel.app]
+**Production URL:** [https://play-portal-2-8rohhlbqz-shujas-projects-88f2bcbc.vercel.app]
 
 **GitHub Repository:** [https://github.com/shuja-tech/Play-Portal-2-dep.git]
 
